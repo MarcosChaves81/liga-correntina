@@ -47,3 +47,31 @@ tests/        pytest
 ## Tests
 
 - pytest. Comandos: `python -m pytest -m "not e2e"` y `python -m pytest -m e2e`.
+
+## Principios de desarrollo
+
+- Priorizar la simplicidad, legibilidad y mantenibilidad del código.
+- Implementar únicamente lo definido en la especificación aprobada.
+- Evitar funciones, dependencias y abstracciones innecesarias.
+
+## Calidad de datos
+
+- No modificar los archivos CSV originales para corregir resultados.
+- Diferenciar los valores nulos de los valores iguales a cero.
+- Definir explícitamente el nivel de granularidad de cada resultado.
+- Evitar la duplicación de registros durante las transformaciones.
+- Establecer un orden determinista cuando los resultados requieran ordenamiento.
+
+## Buenas prácticas SQL
+
+- Utilizar CTE cuando faciliten la comprensión de una consulta.
+- Emplear nombres descriptivos para las CTE y los alias.
+- Separar las etapas de transformación cuando mejore la legibilidad.
+- Centralizar la lógica de cálculo en SQL, evitando duplicarla en Python.
+
+## Validación y trazabilidad
+
+- Cada prueba debe estar vinculada a un criterio de aceptación.
+- Contemplar casos límite definidos en la especificación.
+- Verificar la coherencia de los resultados mediante cálculos manuales durante la prueba humana.
+- No incorporar funcionalidades fuera del alcance aprobado.
