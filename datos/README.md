@@ -9,4 +9,6 @@
 
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
-Probar a mano: `python liga.py`
+Al ejecutar `liga.py` se muestra también la tabla de posiciones, con estadísticas y orden por puntos, diferencia de gol, goles a favor y nombre.
+
+Probar a mano desde `datos/`: `.venv/Scripts/python.exe liga.py`. Tests: `.venv/Scripts/python.exe -m pytest`.
